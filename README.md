@@ -1,7 +1,7 @@
 # Omphalos
 
 ## Overview
-Software that automatically transforms an alarm, incident, or field report into an actionable incident case file: timestamped timeline, attached evidence, decisions, PDF export, and audit log. It connects existing systems—video surveillance, access control, alarms, guard patrols, and visitor logs-without replacing them, supporting on-premise deployment with no mandatory cloud dependency.
+Software that automatically transforms an alarm, incident, or field report into an actionable incident case file: timestamped timeline, attached evidence, decisions, PDF export, and audit log. It connects existing systems-video surveillance, access control, alarms, guard patrols, and visitor logs-without replacing them, supporting on-premise deployment with no mandatory cloud dependency.
 
 ## How It Works
 1. **Trigger:** An alarm, suspicious access event, or field report triggers the creation of a case file.
